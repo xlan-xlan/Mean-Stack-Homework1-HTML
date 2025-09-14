@@ -1,0 +1,132 @@
+*{
+    box-sizing:border-box;
+}
+html,body{
+    height:100%;
+}
+body{
+    margin:0;
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+    color:black;
+}
+main{
+
+    min-height: 100%;
+    display: grid;
+    place-items: start center;
+    padding: 40px 16px;
+}
+form{
+    width: 100%;
+    max-width: 720px;
+    background: var(--bg);
+    padding:28px;
+    border-radius: 14px;
+    box-shadow: 0 6px 24px rgba(16, 24, 40, 0.06);
+}
+h1{
+    margin: 0 0 16px;
+    text-align: center;
+    font-size: 34px;
+    font-weight: 500;
+}
+
+input{
+    display: block; width: 100%;
+}
+
+input[type="text"],
+input[type="tel"],
+input[type="email"],
+input[type="password"] {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid black;
+  border-radius: 10px;
+  outline: none;
+  background: #fff;
+  font-size: 16px;
+  line-height: 1.15;
+  transition: box-shadow .15s ease, border-color .15s ease;
+  margin-top: 10px;   /* nice spacing like the screenshot */
+}
+input::placeholder{
+    color: grey;
+}
+
+input:focus {
+  border-color:blue;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, .25);
+}
+
+.row {
+  display: flex;
+  gap: 14px;
+}
+.Agree {
+  display: flex;
+  gap: 8px;
+}
+input[type="checkbox"] {
+  margin-top:20px;
+  margin-left:-5px;
+  width: 18px;
+  height: 18px;
+}
+label{
+    margin-top: 18px;
+    font-weight:500;
+}
+
+button,a{
+    width:100%;
+    color:white;
+    height: 48px;
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 10px;
+    border: 1px solid transparent;
+    font-weight: 600;
+    align-items: center;
+    text-decoration: none;
+    justify-content: center;
+}
+button{
+    background-color:  #2f80ed;
+    flex:1;
+}
+.sign-up-btn{
+    background-color: rgb(8, 209, 8);
+    text-align: center;
+    flex:1;
+    vertical-align: middle;
+}
+.term{
+    color:blue;
+    margin:0;
+    padding: 5px;
+    border:0;
+    width:70%;
+}
+.tiny{
+    flex: 0 1 70%;
+    margin-left:auto;
+}
+strong{
+    background-color:  #2f80ed;
+    height:5px;
+    width:10px;
+    color:white;
+    padding: 5px;
+    font-size: 10px;
+    font-weight: 600;
+    border-radius: 3px;
+    align-items: center;
+    text-decoration: none;
+    justify-content: center;
+}
+.consent-row{
+    display:flex;
+      align-items: center;
+      gap:12px;
+}
